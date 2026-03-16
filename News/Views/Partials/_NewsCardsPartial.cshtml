@@ -1,0 +1,18 @@
+﻿@model List<NewsArticle>
+
+<div class="news-container" id="newsContainer">
+    @foreach (NewsArticle newsArticle in Model)
+    {
+        <a asp-action="Article" asp-route-id="@newsArticle.ID" class="news_item">
+            <div class="news-card">
+                <img src="~/img/@newsArticle.ThumbnailPath">
+
+                <div class="news-content">
+                    <p class="news-category">@newsArticle.Category</p>
+                    <p class="news-title">@newsArticle.Title</p>
+                    <p class="news-date">Posted: @newsArticle.CreatedTime</p>
+                </div>
+            </div>
+        </a>
+    }
+</div>

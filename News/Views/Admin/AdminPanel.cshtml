@@ -1,0 +1,41 @@
+﻿@using News.Repositories
+
+@{
+    ViewData["Title"] = "Admin Panel";
+}
+
+@section CssLink {
+    <link rel="stylesheet" href="~/css/adminPanel.css" asp-append-version="true" />
+}
+
+<div class="container">
+    <h1>Admin Panel</h1>
+
+    <a class="create-btn" asp-action="CreateNews">Create News</a>
+
+    <table>
+        <tr>
+            <th>Title</th>
+            <th>Category</th>
+            <th>Date</th>
+            <th>Actions</th>
+        </tr>
+
+        @foreach (NewsArticle article in NewsRepository.GetAllNews()) {
+            <tr>
+                <td>
+                    <a asp-controller="News" asp-action="Article" asp-route-id="@article.ID">
+                        @article.Title
+                    </a>
+                </td>
+                <td>@article.Category</td>
+                <td>@article.CreatedTime</td>
+
+                <td class="actions">
+                    <a asp-action="Edit" asp-route-id="@article.ID" style="color: blue;">Edit</a>
+                    <a asp-action="Delete" asp-route-id="@article.ID" style="color: red;">Delete</a>
+                </td>
+            </tr>
+        }
+    </table>
+</div>

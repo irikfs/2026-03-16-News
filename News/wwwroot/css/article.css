@@ -1,0 +1,110 @@
+﻿body {
+    font-family: Arial;
+    margin: 0;
+    background: #f4f4f4;
+}
+
+/* ARTICLE */
+
+.article-container {
+    max-width: 900px;
+    margin: 20px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+}
+
+.article-title {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.article-meta {
+    color: #777;
+    margin-bottom: 20px;
+}
+
+.article-img {
+    width: 100%;
+    border-radius: 6px;
+    margin-bottom: 20px;
+}
+
+.article-content {
+    line-height: 1.7;
+    font-size: 18px;
+}
+
+/* COMMENTS */
+
+.add-comment-form {
+    display: grid;
+    grid-template-areas: "firstname lastname"
+                        "content content"
+                        "button empty";
+    gap: 10px;
+    max-width: 600px;
+}
+
+    .add-comment-form input {
+        padding: 5px;
+    }
+
+    .add-comment-form textarea {
+        grid-area: content;
+        padding: 5px;
+        resize: vertical;
+    }
+
+.firstname-input-container {
+    grid-area: firstname;
+}
+#firstname {
+    width: 100%;
+}
+
+.lastname-input-container {
+    grid-area: lastname;
+}
+#lastname {
+    width: 100%;
+}
+
+.content-input-container {
+    grid-area: content;
+}
+#content {
+    width: 100%;
+}
+
+.add-comment-btn {
+    margin-bottom: 20px;
+    padding: 8px 12px;
+    border: none;
+    background: #1e2a38;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.comments {
+    margin-top: 40px;
+}
+
+.comment {
+    border-top: 1px solid #ddd;
+    padding: 15px 0;
+}
+
+.comment-name {
+    font-weight: bold;
+}
+
+.comment-date {
+    font-size: 12px;
+    color: #777;
+}
+
+.comment-text {
+    margin-top: 5px;
+}

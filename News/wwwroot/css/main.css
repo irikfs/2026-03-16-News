@@ -1,0 +1,197 @@
+﻿* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    background: #f4f4f4;
+}
+
+.validation-error {
+    color: red;
+}
+
+/* NAVBAR */
+
+.selected{
+
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #1e2a38;
+    padding: 15px;
+    color: white;
+}
+
+.nav-left {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    text-decoration: none;
+    color: white;
+}
+
+.categories a {
+    color: white;
+    text-decoration: none;
+    margin-right: 15px;
+}
+
+    .categories a:hover {
+        text-decoration: underline;
+    }
+
+.category-form {
+    display: flex;
+    gap: 15px;
+    margin-left: 20px;
+}
+
+.category-btn {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    padding: 5px 8px;
+}
+
+    .category-btn:hover {
+        text-decoration: underline;
+    }
+
+/* dropdown */
+
+.more-menu {
+    position: relative;
+}
+
+.more-btn {
+    font-weight: bold;
+}
+
+.dropdown {
+    display: none;
+    position: absolute;
+    top: 30px;
+    left: 0;
+    background: white;
+    color: black;
+    min-width: 160px;
+    border-radius: 6px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    flex-direction: column;
+}
+
+    .dropdown button {
+        background: none;
+        border: none;
+        text-align: left;
+        padding: 10px;
+        cursor: pointer;
+        width: 100%;
+    }
+
+        .dropdown button:hover {
+            background: #f2f2f2;
+        }
+
+/* show dropdown on hover */
+
+.more-menu:hover .dropdown {
+    display: flex;
+}
+
+
+.search-bar input {
+    padding: 7px;
+    border-radius: 5px;
+    border: none;
+    width: 200px;
+}
+
+/* FILTER */
+
+.filter {
+    margin: 20px;
+    text-align: right;
+}
+
+    .filter button {
+        padding: 8px 12px;
+        border: none;
+        background: #1e2a38;
+        color: white;
+        cursor: pointer;
+        border-radius: 5px;
+    }
+
+        .filter button:hover {
+            background: #32465a;
+        }
+
+/* NEWS GRID */
+
+.news-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill,minmax(300px,1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+/* CARD */
+
+.news_item {
+    text-decoration: none;
+}
+
+.news-card {
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    transition: 0.2s;
+}
+    .news-card:hover {
+        transform: scale(1.02);
+    }
+
+    .news-card img {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+    }
+
+.news-content {
+    padding: 15px;
+}
+
+.news-category {
+    color: #888;
+    font-size: 14px;
+}
+
+.news-title {
+    font-size: 20px;
+    margin: 10px 0;
+    color: black;
+}
+
+.news-date {
+    font-size: 13px;
+    color: #777;
+}
+
+.news-card a {
+    text-decoration: none;
+    color: black;
+}

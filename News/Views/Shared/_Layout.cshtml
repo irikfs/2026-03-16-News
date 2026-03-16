@@ -1,0 +1,63 @@
+﻿@using News.Enums
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - News</title>
+
+    <link rel="stylesheet" href="~/css/main.css" asp-append-version="true" />
+    @RenderSection("CssLink", required: false)
+</head>
+<body>
+    <header class="navbar">
+        <div class="nav-left">
+            <a asp-action="Index" class="logo">GlobalNews</a>
+
+            <div class="category-form">
+                <button name="category" value="all" class="category-btn">All</button>
+
+                @foreach (Category category in Enum.GetValues(typeof(Category))
+                                                   .Cast<Category>()
+                                                   .Take(6)) {
+                    <button name="category" value="@category.ToString()" class="category-btn">
+                        @category.ToString()
+                    </button>
+                }
+            </div>
+
+            <div class="more-menu">
+                <button type="button" class="category-btn more-btn">
+                    More ▾
+                </button>
+
+                <div class="dropdown">
+                    @foreach (Category category in Enum.GetValues(typeof(Category))
+                                                  .Cast<Category>()
+                                                  .Skip(6)
+                                                  .ToArray()) {
+                        <button name="category" value="@category.ToString()" class="category-btn" style="color: black;">
+                            @category.ToString()
+                        </button>
+                    }
+                </div>
+            </div>
+        </div>
+
+        <div class="search-bar">
+            <form method="get">
+                <input id="searchInput" type="text" name="searchTermn" placeholder="Search news...">
+            </form>
+        </div>
+</header>
+
+    <main>
+        @RenderBody()
+    </main>
+
+    <script src="~/js/main.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>
+

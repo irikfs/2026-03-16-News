@@ -1,0 +1,46 @@
+﻿@model ArticleCommentViewModel
+
+@{
+    ViewData["Title"] = "Article";
+}
+
+@section CssLink {
+    <link rel="stylesheet" href="~/css/article.css" asp-append-version="true" />
+}
+
+@section Scripts {
+    <script src="~/js/article.js" asp-append-version="true"></script>
+}
+
+<div class="article-container">
+    <h4 class="article-title">
+        @Model.NewsArticle.Title
+    </h4>
+
+    <p class="article-meta">
+        Category: @Model.NewsArticle.Category | Posted: @Model.NewsArticle.CreatedTime
+    </p>
+
+    <img class="article-img" src="~/img/@Model.NewsArticle.ThumbnailPath">
+
+    <article class="article-content">
+        <p>
+            @Model.NewsArticle.Content
+        </p>
+    </article>
+
+    <section class="comments">
+        <h2>Comments</h2>
+
+        <form method="post" asp-action="AddComment" class="add-comment-form" id="addCommentForm">
+            <input id="id" type="hidden" name="id" value="@Model.NewsArticle.ID" />
+
+            @await Html.PartialAsync("../Partials/_CommentFormPartial", Model.CommentInputModel)
+
+            <button type="submit" id="addCommentButton" class="add-comment-btn">Add Comment</button>
+        </form>
+
+        @await Html.PartialAsync("../Partials/_CommentsPartial", Model.NewsArticle)
+
+    </section>
+</div>

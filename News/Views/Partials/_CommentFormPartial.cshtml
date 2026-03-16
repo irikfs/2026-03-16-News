@@ -1,0 +1,17 @@
+﻿@model CommentInputModel
+
+<div class="firstname-input-container">
+    <input asp-for="@Model.FirstName" id="firstname" name="firstname"
+           class="add-comment-textarea" placeholder="First Name">
+    <span asp-validation-for="@Model.FirstName" class="validation-error"></span>
+</div>
+<div class="lastname-input-container">
+    <input asp-for="@Model.LastName" id="lastname" name="lastname"
+           class="add-comment-textarea" placeholder="Last Name">
+    <span asp-validation-for="@Model.LastName" class="validation-error"></span>
+</div>
+<div class="content-input-container">
+    <textarea asp-for="@Model.Content" id="content" name="content"
+              class="add-comment-textarea" placeholder="Type comment here..."></textarea>
+    <span asp-validation-for="@Model.Content" class="validation-error"></span>
+</div>

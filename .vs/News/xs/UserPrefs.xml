@@ -1,0 +1,53 @@
+﻿<Properties StartupConfiguration="{8C8F6A77-EE5C-4A56-9E1B-944F79AFC639}|http">
+  <MonoDevelop.Ide.ItemProperties.News PreferredExecutionTarget="/Applications/Firefox.app" />
+  <MonoDevelop.Ide.Workbench ActiveDocument="News/Controllers/AdminController.cs">
+    <Files>
+      <File FileName="News/Views/Shared/_Layout.cshtml" Line="43" Column="22" />
+      <File FileName="News/Controllers/NewsController.cs" Line="70" Column="60" />
+      <File FileName="News/Views/News/Index.cshtml" Line="6" Column="1" />
+      <File FileName="News/Views/News/Article.cshtml" Line="24" Column="73" />
+      <File FileName="News/Views/Partials/_CommentsPartial.cshtml" Line="1" Column="19" />
+      <File FileName="News/Repositories/NewsRepository.cs" Line="323" Column="88" />
+      <File FileName="News/Enums/Category.cs" />
+      <File FileName="News/Views/Partials/_CommentFormPartial.cshtml" Line="7" Column="7" />
+      <File FileName="News/Views/Admin/AdminPanel.cshtml" Line="21" Column="29" />
+      <File FileName="News/Controllers/AdminController.cs" Line="81" Column="24" />
+      <File FileName="News/Views/Admin/CreateNews.cshtml" Line="17" Column="33" />
+      <File FileName="News/Program.cs" Line="22" Column="1" />
+      <File FileName="News/wwwroot/css/adminPanel.css" Line="9" Column="18" />
+      <File FileName="News/Views/Admin/Edit.cshtml" Line="3" Column="1" />
+      <File FileName="News/Models/NewsArticle.cs" Line="22" Column="19" />
+    </Files>
+    <Pads>
+      <Pad Id="ProjectPad">
+        <State name="__root__">
+          <Node name="News" expanded="True">
+            <Node name="News">
+              <Node name="Controllers" expanded="True">
+                <Node name="AdminController.cs" selected="True" />
+              </Node>
+              <Node name="Enums" expanded="True" />
+              <Node name="Models" expanded="True" />
+              <Node name="Repositories" expanded="True" />
+              <Node name="Views">
+                <Node name="News" expanded="True" />
+                <Node name="Partials" expanded="True" />
+                <Node name="Shared" expanded="True" />
+              </Node>
+              <Node name="wwwroot">
+                <Node name="css" expanded="True" />
+                <Node name="js" expanded="True" />
+              </Node>
+            </Node>
+          </Node>
+        </State>
+      </Pad>
+    </Pads>
+  </MonoDevelop.Ide.Workbench>
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
+  <MonoDevelop.Ide.DebuggingService.Breakpoints>
+    <BreakpointStore />
+  </MonoDevelop.Ide.DebuggingService.Breakpoints>
+  <MultiItemStartupConfigurations />
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+</Properties>

@@ -1,0 +1,13 @@
+﻿@model List<NewsArticle>
+
+@{
+    ViewData["Title"] = "Home Page";
+}
+
+
+<div class="filter">
+    <button name="sort" value="newerFirst" class="sort">Newer First</button>
+    <button name="sort" value="olderFirst" class="sort">Older First</button>
+</div>
+
+@await Html.PartialAsync("../Partials/_NewsCardsPartial", Model)
